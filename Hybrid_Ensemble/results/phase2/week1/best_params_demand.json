@@ -1,0 +1,18 @@
+{
+  "n_estimators": 784,
+  "max_depth": 8,
+  "learning_rate": 0.012295906692416219,
+  "subsample": 0.6275888866153237,
+  "colsample_bytree": 0.9774278117182947,
+  "colsample_bylevel": 0.9452668440445623,
+  "colsample_bynode": 0.6458050445111984,
+  "gamma": 0.5880116755859092,
+  "min_child_weight": 18,
+  "reg_alpha": 0.8449209732567604,
+  "reg_lambda": 8.329420754899772,
+  "max_bin": 226,
+  "tree_method": "hist",
+  "random_state": 42,
+  "n_jobs": -1,
+  "verbosity": 0
+}

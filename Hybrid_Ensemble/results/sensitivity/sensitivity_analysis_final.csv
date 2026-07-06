@@ -1,0 +1,5 @@
+Cost_Ratio,Adj_Factor,XGBoost_Cost_RMB,Adjustment_Cost_RMB,Hybrid_Cost_RMB,Adj_vs_XGB_pct,Hybrid_vs_XGB_pct,XGB_Stockout_Rate_pct,Adj_Stockout_Rate_pct,Hybrid_Stockout_Rate_pct,XGB_Holding_RMB,XGB_Stockout_RMB
+5:1,1.1667,3726.7,2951.3,3019.1,20.8,19.0,40.6,26.3,26.0,782.9,2943.8
+10:1,1.1818,3335.3,2252.9,2421.1,32.5,27.4,40.6,25.1,26.0,391.5,2943.8
+15:1,1.1875,3204.1,2005.9,2220.7,37.4,30.7,40.6,24.8,26.0,260.3,2943.8
+20:1,1.1905,3139.5,1881.5,2122.0,40.1,32.4,40.6,24.7,26.0,195.7,2943.8

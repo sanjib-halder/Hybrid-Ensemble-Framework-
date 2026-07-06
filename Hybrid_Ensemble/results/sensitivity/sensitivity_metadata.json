@@ -1,0 +1,34 @@
+{
+  "n_observations": 1149,
+  "fold": 1,
+  "cost_scenarios": {
+    "5:1": {
+      "cs": 2.0,
+      "ch": 0.4
+    },
+    "10:1": {
+      "cs": 2.0,
+      "ch": 0.2
+    },
+    "15:1": {
+      "cs": 2.0,
+      "ch": 0.133
+    },
+    "20:1": {
+      "cs": 2.0,
+      "ch": 0.1
+    }
+  },
+  "waste_cost_fixed": 1.5,
+  "simulator": "Two-component: cost = leftover * ch + shortage * cs (Ch + Cs only; consistent with Tables 6 and 7)",
+  "hybrid_r2": 0.7067734369690688,
+  "xgb_r2": 0.754351794719696,
+  "hybrid_reduction_range": [
+    19.0,
+    32.4
+  ],
+  "adj_reduction_range": [
+    20.8,
+    40.1
+  ]
+}

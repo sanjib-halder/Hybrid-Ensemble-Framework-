@@ -1,0 +1,141 @@
+Feature,Importance
+sales_rolling_mean_7_t-30,0.3028111
+sales_rolling_mean_14_t-30,0.041275058
+price_lag_7_t-30,0.037324402
+price_lag_7_t-27,0.031999577
+sales_rolling_mean_14_t-27,0.0221063
+sales_rolling_mean_28_t-30,0.020687975
+day_of_week_t-30,0.01595108
+quarter_t-27,0.014882165
+wholesale_7d_change_t-28,0.012406549
+day_of_week_t-28,0.012222713
+price_lag_7_t-29,0.010421805
+quarter_t-29,0.010364147
+week_of_year_t-28,0.010042316
+Loss Rate (%)_t-28,0.009992542
+sales_lag_14_t-27,0.009906201
+wholesale_7d_avg_t-30,0.008671851
+sales_rolling_std_28_t-29,0.00854697
+month_t-27,0.008287589
+quarter_t-26,0.008038863
+Wholesale Price (RMB/kg)_t-29,0.007897243
+month_t-29,0.007879664
+price_lag_14_t-27,0.007687777
+sales_rolling_mean_28_t-28,0.0070069223
+sales_lag_1_t-27,0.0067481524
+price_lag_28_t-28,0.0066931276
+price_lag_7_t-28,0.0066219848
+sales_rolling_mean_14_t-28,0.0064303055
+sales_lag_1_t-30,0.0058655473
+gross_margin_t-27,0.0057650274
+sales_rolling_mean_14_t-29,0.005751212
+week_of_year_t-26,0.005747588
+sales_lag_1_t-29,0.005676913
+sales_rolling_std_7_t-27,0.005658587
+day_of_month_t-29,0.0056490926
+day_of_month_t-28,0.0056367195
+margin_ratio_t-26,0.0052051293
+week_of_year_t-29,0.0051771263
+sales_rolling_std_7_t-29,0.0051321993
+is_weekend_t-29,0.0051212218
+gross_margin_t-26,0.0050226813
+sales_lag_1_t-26,0.004991299
+sales_lag_7_t-29,0.004874239
+Wholesale Price (RMB/kg)_t-28,0.0048658224
+month_t-30,0.004860605
+margin_ratio_t-30,0.0048316596
+sales_rolling_mean_7_t-28,0.0047947704
+wholesale_7d_change_t-27,0.0047500376
+price_lag_28_t-29,0.004571329
+week_of_year_t-27,0.004413115
+sales_rolling_mean_28_t-29,0.004398508
+gross_margin_t-28,0.00438285
+sales_lag_7_t-28,0.0043803947
+Wholesale Price (RMB/kg)_t-26,0.004222593
+sales_rolling_mean_7_t-27,0.004070714
+day_of_month_t-27,0.0040264726
+wholesale_7d_avg_t-26,0.0039891903
+sales_rolling_std_7_t-30,0.0039672805
+day_of_week_t-26,0.0039571533
+week_of_year_t-30,0.003953878
+price_lag_28_t-27,0.003942915
+day_of_week_t-29,0.00388302
+month_t-28,0.003791157
+price_lag_1_t-28,0.003786678
+gross_margin_t-29,0.0037306985
+sales_rolling_mean_14_t-26,0.0037082906
+sales_rolling_std_28_t-27,0.0037012207
+sales_rolling_std_28_t-26,0.0036702557
+sales_lag_14_t-26,0.003647834
+margin_ratio_t-28,0.0036228162
+price_lag_28_t-26,0.003608019
+Unit Selling Price (RMB/kg)_t-26,0.0035948218
+sales_lag_7_t-26,0.003588813
+price_lag_28_t-30,0.003488542
+sales_rolling_std_28_t-28,0.0034356583
+sales_rolling_std_14_t-28,0.0034263139
+Wholesale Price (RMB/kg)_t-30,0.0034053326
+sales_lag_14_t-30,0.003399643
+month_t-26,0.0033723495
+wholesale_7d_change_t-30,0.0033201778
+sales_lag_28_t-27,0.003257916
+sales_lag_28_t-26,0.0032178299
+sales_rolling_std_28_t-30,0.0031554012
+sales_lag_7_t-27,0.0031068202
+sales_rolling_std_14_t-27,0.003088026
+sales_lag_28_t-29,0.003080147
+sales_rolling_mean_7_t-26,0.0030555048
+sales_rolling_mean_7_t-29,0.003006441
+wholesale_7d_avg_t-27,0.0029842881
+wholesale_7d_change_t-29,0.0029684224
+wholesale_7d_change_t-26,0.002954977
+sales_rolling_std_14_t-30,0.0029519864
+price_lag_1_t-26,0.0029445833
+Unit Selling Price (RMB/kg)_t-27,0.00287784
+Loss Rate (%)_t-30,0.002873103
+Unit Selling Price (RMB/kg)_t-28,0.0026754455
+wholesale_7d_avg_t-28,0.0026696874
+margin_ratio_t-29,0.00266858
+sales_lag_14_t-29,0.002638904
+Unit Selling Price (RMB/kg)_t-30,0.002600505
+sales_rolling_mean_28_t-26,0.0025964077
+sales_lag_14_t-28,0.0025695057
+Unit Selling Price (RMB/kg)_t-29,0.0025528267
+sales_lag_28_t-30,0.0025418368
+gross_margin_t-30,0.0025323885
+sales_lag_7_t-30,0.0025218832
+price_lag_1_t-27,0.002503262
+sales_rolling_std_7_t-28,0.0024333724
+day_of_month_t-26,0.0024304695
+sales_rolling_std_7_t-26,0.0023913765
+price_lag_14_t-29,0.002373073
+wholesale_7d_avg_t-29,0.0023091978
+sales_lag_28_t-28,0.0023047903
+sales_lag_1_t-28,0.0022896107
+margin_ratio_t-27,0.0022679288
+quarter_t-28,0.002265687
+day_of_month_t-30,0.0022412124
+price_lag_14_t-28,0.0021476096
+sales_rolling_std_14_t-26,0.0021189128
+price_lag_7_t-26,0.0019899686
+price_lag_1_t-29,0.0019868263
+price_lag_14_t-26,0.0018677725
+sales_rolling_std_14_t-29,0.0018655747
+price_lag_1_t-30,0.0018437428
+day_of_week_t-27,0.0016518804
+sales_rolling_mean_28_t-27,0.0016168669
+price_lag_14_t-30,0.001536437
+Loss Rate (%)_t-26,0.00073333416
+Discount_t-26,0.0
+Discount_t-27,0.0
+Wholesale Price (RMB/kg)_t-27,0.0
+Discount_t-29,0.0
+Loss Rate (%)_t-29,0.0
+quarter_t-30,0.0
+is_weekend_t-30,0.0
+Loss Rate (%)_t-27,0.0
+is_weekend_t-27,0.0
+Discount_t-30,0.0
+is_weekend_t-26,0.0
+is_weekend_t-28,0.0
+Discount_t-28,0.0
